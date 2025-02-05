@@ -1,9 +1,9 @@
-### Welcome to the TheJetsons wiki!
+# Welcome to the TheJetsons wiki!
 
 ## Team:
-# Alison
-# Logan
-# Kaden
-# Hailey
-# Jarhec
+### Alison
+### Logan
+### Kaden
+### Hailey
+### Jarhec
 

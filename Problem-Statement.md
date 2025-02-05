@@ -1,5 +1,6 @@
 ## Overview
 ThoughtBubble is a family communication application that allows you to signal to your family members all of your emotions. Have you ever had a super bad day and are not in the mood to be bothered by your family when you get home, had a really good day at work or school and are eager to talk about it, or how about you just need a hug? ThoughtBubble allows you to do all of this without having to directly confront your family members or have the tough conversations that come with talking about your emotions. 
+
 Many families are separated, for jobs, military service, or for school, so being able to communicate where their head is at can be difficult. ThoughtBubble is not limited to strictly families, but can also be used among friends or close-knit groups as well. Have you ever needed to remember birthdays, important events, or celebrations coming up in the lives of your loved ones without having to ask or possibly having to shamefully admit that you forgot? ThoughtBubble will allow you to keep track of all of these important life events along with the emotional needs of those you love in one simple place.
 
 ## Implementation

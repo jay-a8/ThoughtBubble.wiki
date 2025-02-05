@@ -5,7 +5,7 @@
 
 
 ## Team:
-##### Alison - Sophomore in Cybersecurity
+##### Allison - Sophomore in Cybersecurity
 ##### Logan - Junior in Computer Science
 ##### Kaden - Sophomore in Cybersecurity
 ##### Hailey - Senior in Computer Science

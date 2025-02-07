@@ -5,6 +5,7 @@ ThoughtBubble aims to turn screen time into family time! Families these days are
 
 #### Read our [Problem Statement](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-thejetsons/wiki/Problem-Statement)
 
+![Demo](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-thejetsons/blob/8c917ec858ab0af11ec14e94f5ee1c84b9f8242c/Demo%20Home%20Page%20-%20ThoughtBubble.png)
 
 ## Team:
 + Allison - Sophomore in Cybersecurity

@@ -21,7 +21,7 @@
 
 **Acceptance Test** Demonstrate functional display that shows when family members update their statuses, as well perform a status or mood switch.
 
-## User Story 3. Serve as a planning hub
+## User Story 3. Serve as a Planning Hub
 **Story**: As a person with a lot of different responsibilities, I want a calendar that is able to track and organize my different tasks effectively and communicate  all the things I have to do with my family, so that my family can stay informed about my schedule. 
 
 **Elaboration**: Users need the ability to schedule their tasks and have them be made visible to other users in their group.

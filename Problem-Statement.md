@@ -18,7 +18,7 @@ The user interface aims to be inviting by using a variety of cool colors to prom
 The primary end user for our family communication planner is an average family with basic modern skills when it comes to using technology. With families using the tool, there will be members of various ages that may have a lower or higher grasp of these skills, in which the tool will need to accommodate for in its ease of use. There also may be members of a family who are either too young or old to use technology effectively, where we will need basic functionality for users in this case. Families can also change, in which the tool will need to adapt to these changes, which can create an overall tailored experience for "families" that may not be all blood-related. 
 
 ## Value Proposition
-Value proposition here
+Our communication software will bring families closer together by streamlining the communication process. By being able to display how you are feeling with a click of the button and having real time conversation you are saving precious time that may have been wasted by dragging out difficult situations. Through the use of our software families will be able to get more comfortable with how they feel and be increasingly more solution oriented towards those feelings.
 
 ## Product Core
 The single thing that our product will do better than any others is that while other competitors make solutions to staying connected socially, our product is a solution to staying connected emotionally. We feel that families who value being connected in a more intimate way will find something here that other applications, specifically social media and communication applications simply can't provide, which is a safe space to communicate at an emotional level.

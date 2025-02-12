@@ -1,4 +1,4 @@
-# User Stories
+# Initial User Stories
 ## User Story 1. Enhance Family Communication
 **Story**: As a mother, I want to see all of my children's schedules and their emotional needs so I can feel more involved.
 

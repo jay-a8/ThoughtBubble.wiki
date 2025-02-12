@@ -6,3 +6,4 @@
 **Effort Estimation**: 13.
 **Acceptance Test**: Demonstrate user interface that has functional display that shows family members moods and statuses, and demonstrate the ability to change own mood and status.
 
+## User Story 

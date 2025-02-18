@@ -1,4 +1,4 @@
-## Sprint 1 
+## Sprint 1 ###### 02/19
 ###### 02/19
 + Start installing JavaFx
 + Easy Hello World using JavaFx

@@ -1,5 +1,5 @@
 ## Sprint 1 
-### hellow
+###### 02/19
 + Start installing JavaFx
 + Easy Hello World using JavaFx
 + Make sure everyone can run JavaFx

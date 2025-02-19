@@ -8,10 +8,10 @@
 
 ## Sprint 2
 ###### 02/20 - 03/05
-
-
-
-
++ Look into Screen Builder
++ Design Main page
++ Add a calendar
++ Look into storing the data
 
 ## Sprint 3
 ###### 03/06 - 03/26

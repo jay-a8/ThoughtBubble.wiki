@@ -39,7 +39,7 @@ Sprint technical lead: Kaden
 Sprint velocity: 
 
 Team performance: 
-Jarhec:  
+Jarhec: 
 Allison: 
 Kaden: 
 Hailey: 

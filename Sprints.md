@@ -25,36 +25,96 @@ Getting JavaFx working for everyone was a challenge and getting everyone to be a
 ## Sprint 2
 ###### 02/20 - 03/05
 Sprint Goals
-+ Install and use Screen Builder
++ Install and use Scene Builder
 + Design Main page
 + Add a calendar
 + Look into storing the data
-+ Develop Test
++ Develop Tests
++ Create build.xml
 
-Sprint scrum master:
+Sprint scrum master: Logan
 
+Sprint technical lead: Kaden
+
+Sprint velocity: 
+
+Team performance: 
+Jarhec:  
+Allison: 
+Kaden: 
+Hailey: 
+Logan: 
+
+Sprint reflection: 
 
 ## Sprint 3
 ###### 03/06 - 03/26
 Sprint Goals
++ Implement storing data
++ User profile
++ Add mood changes with colors
++ Create dummy users
++ Create "What I Need" feature
 
+Sprint scrum master: Kaden
 
+Sprint technical lead: Hailey
 
+Sprint velocity: 
 
+Team performance: 
+Jarhec:  
+Allison: 
+Kaden: 
+Hailey: 
+Logan: 
+
+Sprint reflection: 
 
 
 ## Sprint 4
 ###### 03/27 - 04/09
 Sprint Goals
++ User groups
++ Turn data into feedback
++ Turn data into pie chart
++ Add nicknames for users in groups
 
+Sprint scrum master: Jarhec
 
+Sprint technical lead: Allison
 
+Sprint velocity: 
 
+Team performance: 
+Jarhec:  
+Allison: 
+Kaden: 
+Hailey: 
+Logan: 
+
+Sprint reflection: 
 
 
 ## Sprint 5
 ###### 04/10 - 04/30
 Sprint Goals
++ Finalize Readme file
++ Add display of groups emotions
++ Add calendar events
++ Add profile picture to user
 
+Sprint scrum master: Allsion
 
+Sprint technical lead: Jarhec
 
+Sprint velocity: 
+
+Team performance: 
+Jarhec:  
+Allison: 
+Kaden: 
+Hailey: 
+Logan: 
+
+Sprint reflection: 

@@ -63,7 +63,7 @@ Sprint technical lead: Hailey
 Sprint velocity: 
 
 Team performance: 
-Jarhec:  
+Jarhec:
 Allison: 
 Kaden: 
 Hailey: 
@@ -87,7 +87,7 @@ Sprint technical lead: Allison
 Sprint velocity: 
 
 Team performance: 
-Jarhec:  
+Jarhec:
 Allison: 
 Kaden: 
 Hailey: 
@@ -111,7 +111,7 @@ Sprint technical lead: Jarhec
 Sprint velocity: 
 
 Team performance: 
-Jarhec:  
+Jarhec:
 Allison: 
 Kaden: 
 Hailey: 

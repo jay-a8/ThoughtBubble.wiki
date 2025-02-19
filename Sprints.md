@@ -8,7 +8,7 @@
 
 ## Sprint 2
 ###### 02/20 - 03/05
-+ Look into Screen Builder
++ Install and use Screen Builder
 + Design Main page
 + Add a calendar
 + Look into storing the data

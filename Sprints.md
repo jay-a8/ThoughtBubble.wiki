@@ -6,8 +6,11 @@ Sprint Goals
 + Make sure everyone can run JavaFx
 
 Scrum master: Allison
+
 Sprint technical lead: Jarhec
+
 Sprint velocity: 5
+
 Team performance: 
 Jarhec: 20% 
 Allison: 20%

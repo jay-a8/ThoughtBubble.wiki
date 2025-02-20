@@ -9,10 +9,10 @@ Scrum master: Allison
 
 Sprint technical lead: Logan
 
-Sprint velocity: 5
+Sprint velocity: 8
 
 Team performance: 
-Jarhec: 20% 
+Jarhec: 20% research and installed JavaFx. Created simple working program to get familiarized with JavaFx. 
 Allison: 20%
 Kaden: 20%
 Hailey: 20%

@@ -7,7 +7,7 @@ Sprint Goals
 
 Scrum master: Allison
 
-Sprint technical lead: Jarhec
+Sprint technical lead: Logan
 
 Sprint velocity: 5
 

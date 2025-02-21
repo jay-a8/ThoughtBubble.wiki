@@ -12,11 +12,16 @@ Sprint technical lead: Logan
 Sprint velocity: 8
 
 Team performance: 
-Jarhec: 20% research and installed JavaFx. Created simple working program to get familiarized with JavaFx. 
-Allison: 20%
-Kaden: 20%
-Hailey: 20%
-Logan: 20%
+
+**Jarhec:** 20%, researched and installed JavaFX. Created simple working program to get familiarized with JavaFx. Contributed to Project Wiki.
+
+**Allison:** 20%, researched and installed JavaFX. Contributed to Project Wiki.
+
+**Kaden:** 20%, researched and installed JavaFX. Contributed to Project Wiki.
+
+**Hailey:** 20%, researched and installed JavaFX. Contributed to Project Wiki
+
+**Logan:** 20%, researched and installed JavaFX. Contributed to Project Wiki.
 
 Sprint reflection: Communication and working on Wiki pages went very well. Getting at least one GUI working went well. Getting branches and being organized with issues and requirements went well also. 
 Getting JavaFx working for everyone was a challenge and getting everyone to be able to run the same project was giving us challenges.

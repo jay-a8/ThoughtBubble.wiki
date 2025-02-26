@@ -1,7 +1,5 @@
 ### Hardware and external software requirements
-Our product requires the JavaFx program to run.
-
-what kind of hardware, operating system, and other software does your product require to run? Be realistic, if your product does not need a high-performance gaming PC, do not say that it does.
+ThoughtBubble works on a Mac, Linux, and Windows operating system. The program should be run with an IDE that has JavaFX installed. 
 ***
 
 ### Security: 

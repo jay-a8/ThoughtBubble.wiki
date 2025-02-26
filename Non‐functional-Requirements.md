@@ -17,5 +17,5 @@ describe the levels of usability of your system, and relate these to your end us
 ***
 
 ### Reliability: 
-
+ThoughtBubble will be a reliable place to use as an effective planner with our calendar or a helpful communicator that can be used by families or other groups. It should be reliable in keeping track of events in your life, your moods, and your needs as well as display all of them in a simple to understand user interface. 
 ***

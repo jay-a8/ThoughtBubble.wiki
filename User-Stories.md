@@ -1,66 +1,88 @@
 # Initial User Stories
-## User Story 1. Enhance Family Communication
-**Story**: As a mother, I want to see all of my children's schedules and their emotional needs so I can feel more involved.
+## User Story 1. Input Mood
+**Story**: As a user, I want to input my current emotional status and have it saved so that I can document how I am feeling.
 
-**Elaboration**: Users should be able to view calendar to keep track of both moods, and important events, so we need to support or develop a functional calendar
+**Elaboration**: Users should be able to input their mood and have all their past moods saved on the platform as a way to see where they were emotionally and where they are now.
 
-**Constraints**: Groups are currently limited to only 10 members per group, so if the family is larger it could cause issues.
+**Constraints**: Keeping track of any data entered by the user and having it accessible in another session of the program.
 
 **Effort Estimation**: 13.
 
-**Acceptance Test**: Demonstrate user interface that has functional display that shows family members moods and statuses, and demonstrate the ability to change own mood and status.
+**Acceptance Test**: Whether the user can choose a current mood or not, and if their moods are stored and accessible after they close the program.
 
-## User Story 2. Display Status and Mood
-**Story**: As an out-of-state college student, I want to know when my family needs to talk so that I can reach out to my family.
+## User Story 2. Input Needs
+**Story**: As a kid, I want to input what kind of communication I would like to happen so that my family can best support me emotionally.
 
-**Elaboration**: Users should be able to view the mood of family members in a group and also see statuses such as “sad, need to talk” or "happy, “open to chatting”. So we should develop a functional display with that displays mood and statuses.
+**Elaboration**: Users should be able to input what actions they are open to at the moment such as “need to talk” or "need some space” in order for families to better understand their needs at the moment.
 
-**Constraints**: Currently we only have planned default moods and statuses, but are open to custom.
+**Constraints**: Currently we only have planned default “needs”, but are open to custom.
 
 **Effort Estimation**: 21
 
-**Acceptance Test**: Demonstrate functional display that shows when family members update their statuses, as well perform a status or mood switch.
+**Acceptance Test**: Be able to demonstrate the current need displayed being switched to the most recent need entered by the user.
 
-## User Story 3. Serve as a Planning Hub
-**Story**: As a person with a lot of different responsibilities, I want a calendar that is able to track my different tasks effectively, so that my family can stay informed about my schedule. 
+## User Story 3. Display Mood
+**Story**: As a mother, I want to see the current emotional status my children have entered  so that I know where their heads are at.
 
-**Elaboration**: Users need the ability to schedule their tasks and have them be made visible to other users in their group.
+**Elaboration**: Users should be able to view the mood that their group members have reported to stay updated on everyone's emotions.
 
-**Constraints**:Possible constraints is having a limit on how many events can be scheduled per day/week/month.
-
-**Effort Estimation**: 55
-
-**Acceptance Test**: Demonstrate a functional calendar on application that has different events scheduled. Perform adding events as well as removing them from the calendar, and test limits of how many events can be added when hit the max.
-
-## User Story 4: Mood Pie Chart
-**Story**: As the oldest child in the family, I want a quick way to see my family's feelings/mood average over the week so I can stay informed.
-
-**Elaboration**: Users need the ability to see a quick pie chart that shows the averages of the group's feelings/mood per week. The pie chart should be color coded to create efficiency and simple interpretation.
-
-**Constraints**: We can only demonstrate the overall mood of a group if there has been inputted statuses and moods, if not moods or statuses have been inputted by a member then they will not be included in the pie chart.
+**Constraints**: Ensuring each user has live updates of what other users have entered into the system.
 
 **Effort Estimation**: 13
 
-**Acceptance Test**: Demonstrate a functional user interface that displays a pie chart of  a groups overall mood, show different groups that have different or varying inputs to demonstrate a color change on the pie chart.
+**Acceptance Test**: Demonstrate user interface that has a functional display that shows family members' most recent mood.
 
-## User Story 5: Multiple Groups
-**Story**: As a member of a large friend group, I want a place where I can see how all my friends are doing so we can coordinate a time to make plans.
+## User Story 4: Display Needs
+**Story**: As an out-of-state college student, I want to be able to see my group member’s needs so that I know when I should reach out to my family.
 
-**Elaboration**: Users need the ability to name the group they are a part of, as well as be a part of multiple groups, not just families. We need to have a functional calendar that shows plans as well as member statuses.
+**Elaboration**: Users should be able to view the needs of family members in a group so that they know what the next step is to help their family member. 
 
-**Constraints**: Users are limited to being in a maximum of 4 different groups.
-
-**Effort Estimation**: 8
-
-**Acceptance Test**: Demonstrate the ability to change groups, create a new group, and be a part of multiple groups in a functional user interface.
-
-## User Story 6: Status Change Notification
-**Story**: As a member of the military, I want to feel connected to my family even though we are far apart so that I will be able to still feel a part of their day to day lives by being notified about certain changes.
-
-**Elaboration**: We should implement a notification system of when mood or status is changed in a group. For example, if someone changes their status to “down to chat!” it should notify other members of the group.
-
-**Constraints**: Notifications can be limited to only change in status
+**Constraints**: Being able to show live needs entered into the system from different accounts.
 
 **Effort Estimation**: 21
 
-**Acceptance Test**: Demonstrate a notification when a status is changed by performing a status change of a member of a group.
+**Acceptance Test**: Demonstrate functional display that shows when family members update their needs, as well perform a need switch.
+
+## User Story 5: Keep Track of Emotions
+**Story**: As a user, I want a calendar that displays my family members' moods and an approximate time they entered them so that I can see if a member’s mood drastically changes and check up on them.
+
+**Elaboration**: Users need the ability to see changes in family members' mood throughout the day/week to be able to have the bigger picture of their family’s head space. 
+
+**Constraints**: Possible constraints is having a limit on how many moods can be displayed per day/week/month, and having a timestamp associated with each mood entered.
+
+**Effort Estimation**: 8
+
+**Acceptance Test**: Demonstrate a functional calendar display with other members in a group shown with timestamps accurate to what was entered.
+
+## User Story 6: Mood Pie Chart
+**Story**: As the oldest child in the family, I want a quick way to see my feelings/mood average over the week so that I can gauge how I am doing overall.
+
+**Elaboration**: Users need the ability to see a quick pie chart that shows the averages of their feelings/mood per week. The pie chart should be color coded to create efficiency and simple interpretation. 
+
+**Constraints**: Being able to have moods correlate to a numerical value, and storing data entered over several sessions to compile and display.
+
+**Effort Estimation**: 21
+
+**Acceptance Test**: Demonstrate a functional user interface that displays a pie chart of a user’s entered moods.
+
+## User Story 7: Large Groups
+**Story**: As a member of a large friend group, I want to be able to add all my friends to the program so that we can all stay updated on emotional statuses.
+
+**Elaboration**: Users need the ability to add all the people they want to a group so that no one feels left out.
+
+**Constraints**: Groups are currently limited to 10 members per group.
+
+**Effort Estimation**: 21
+
+**Acceptance Test**: Be able to add up to 10 unique users to a group.
+
+## User Story 8: Customizable Groups
+**Story**: As a father, I want to be able to customize the name displayed for my group as well as customize my family member’s display names so that I can refer to my family as the nicknames I know them by.
+
+**Elaboration**: Users need the ability to create a group with a custom name and set nicknames only visible to them for members in their group.
+
+**Constraints**: Filtering inappropriate names/references, and mapping the nickname entered to the username of the actual user being referenced. 
+
+**Effort Estimation**: 21
+
+**Acceptance Test**: Be able to display changed group and member names.

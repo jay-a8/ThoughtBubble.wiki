@@ -3,7 +3,7 @@ ThoughtBubble works on a Mac, Linux, and Windows operating system. The program s
 ***
 
 ### Security: 
-describe what level of security your product needs and describe particular information it might have that is sensitive; describe what kind of potential access points exist in your product that someone might use to hack it (e.g., does it receive network communication?).
+Our product needs an acceptable level of security and may contain sensitive information of the families that use the product. As of now, the most sensitive information that can be extracted from the software would be the actual names of family members and perhaps information that appears on the calendar. Potential access points for this data may be found through the non-encrypted file/files the information is saved to, as the product does not receive at network connection.
 
 ***
 ### Performance: 

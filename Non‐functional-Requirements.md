@@ -11,7 +11,7 @@ describe reasonable user expectations of performance for your product.
 ***
 
 ### Usability: 
-describe the levels of usability of your system, and relate these to your end user profile. Are there basic and advanced modes or capabilities that need well-separated in your user interface?
+In our family planner, ThoughtBubble, we have the basic level of knowing the current date. This is a basic capability that is displayed on the homescreen but also has an advanced mode when clicked on the specific calendar button. Features like events, feedback, and groups. Another level of usability, as explained in our end user profile, would be to be able to customize your mood according to a color. This capability can be accessed on the homepage as well. Users will be able to save their information and our software helps by providing averages per week. This can also help with connecting to other family members. 
 ***
 
 ### Reliability: 

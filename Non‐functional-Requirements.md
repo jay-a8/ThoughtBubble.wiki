@@ -17,5 +17,5 @@ describe the levels of usability of your system, and relate these to your end us
 ***
 
 ### Reliability: 
-describe where and to what level your system needs to be reliable.
+
 ***

@@ -7,7 +7,7 @@ describe what level of security your product needs and describe particular infor
 
 ***
 ### Performance: 
-describe reasonable user expectations of performance for your product.
+Users should expect our product to run quickly and have immediate output when making changes to their profile/group and when looking at different calendar views. When looking at aggregated data they will be able to see the charts after an at most one second delay, as a result of the charts being computed at request/runtime. 
 ***
 
 ### Usability: 

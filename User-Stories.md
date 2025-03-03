@@ -2,7 +2,7 @@
 ## User Story 1. Input Mood
 **Original Story**: As a user, I want to input my current emotional status and have it saved so that I can document how I am feeling.
 
-**Revised Story**: As a user, I want to input my current emotional status using a dropdown list, and have it saved in the app so that I can document how I am feeling.
+**_Revised Story_**: As a user, I want to input my current emotional status using a dropdown list, and have it saved in the app so that I can document how I am feeling.
 
 **Elaboration**: Users should be able to input their mood using a dropdown menu of preset moods and have all their past moods saved on the platform as a way to see where they were emotionally and where they are now.
 

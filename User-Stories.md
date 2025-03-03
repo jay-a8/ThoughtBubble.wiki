@@ -50,7 +50,7 @@
 
 **Constraints**: Possible constraints is having a limit on how many moods can be displayed per day/week/month, and having a timestamp associated with each mood entered.
 
-**Effort Estimation**: 13
+**Effort Estimation**: 21
 
 **Acceptance Test**: Demonstrate a functional calendar display with other members in a group shown with timestamps accurate to what was entered.
 
@@ -61,7 +61,7 @@
 
 **Constraints**: Being able to have moods correlate to a numerical value, and storing data entered over several sessions to compile and display.
 
-**Effort Estimation**: 21
+**Effort Estimation**: 13
 
 **Acceptance Test**: Demonstrate a functional user interface that displays a pie chart of a user’s entered moods.
 

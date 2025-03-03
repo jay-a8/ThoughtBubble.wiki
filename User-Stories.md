@@ -39,7 +39,9 @@
 **Acceptance Test**: Demonstrate user interface that has a functional display that shows family members' most recent mood.
 
 ## User Story 4: Display Needs
-**Story**: As an out-of-state college student, I want to be able to see my group member’s needs so that I know when I should reach out to my family.
+**Original Story**: As an out-of-state college student, I want to be able to see my group member’s needs so that I know when I should reach out to my family.
+
+**_Revised Story_**: As an out-of-state college student, I want to be able to see my group member’s needs displayed on the main screen so that I know when I should reach out to my family.
 
 **Elaboration**: Users should be able to view the needs of family members in a group so that they know what the next step is to help their family member. 
 
@@ -50,7 +52,9 @@
 **Acceptance Test**: Demonstrate functional display that shows when family members update their needs, as well perform a need switch.
 
 ## User Story 5: Keep Track of Emotions
-**Story**: As a user, I want a calendar that displays my family members' moods and an approximate time they entered them so that I can see if a member’s mood drastically changes and check up on them.
+**Original Story**: As a user, I want a calendar that displays my family members' moods and an approximate time they entered them so that I can see if a member’s mood drastically changes and check up on them.
+
+**_Revised Story_**: As a user, I want a calendar that displays my family members' moods (using color-coded mood icons) and the approximate time they were entered, so that I can track if a member’s mood drastically changes (e.g., from 'happy' to 'sad') and check up on them. 
 
 **Elaboration**: Users need the ability to see changes in family members' mood throughout the day/week to be able to have the bigger picture of their family’s head space. 
 
@@ -61,7 +65,9 @@
 **Acceptance Test**: Demonstrate a functional calendar display with other members in a group shown with timestamps accurate to what was entered.
 
 ## User Story 6: Mood Pie Chart
-**Story**: As the oldest child in the family, I want a quick way to see my feelings/mood average over the week so that I can gauge how I am doing overall.
+**Original Story**: As the oldest child in the family, I want a quick way to see my feelings/mood average over the week so that I can gauge how I am doing overall.
+
+**_Revised Story_**: As the oldest child in the family, I want to see how often I entered different moods through a pie chart over a week of using the app so that I can gauge how I am doing overall.
 
 **Elaboration**: Users need the ability to see a quick pie chart that shows the averages of their feelings/mood per week. The pie chart should be color coded to create efficiency and simple interpretation. 
 

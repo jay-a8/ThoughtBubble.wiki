@@ -13,7 +13,9 @@
 **Acceptance Test**: Whether the user can choose a current mood or not, and if their moods are stored and accessible after they close the program.
 
 ## User Story 2. Input Needs
-**Story**: As a kid, I want to input what kind of communication I would like to happen so that my family can best support me emotionally.
+**Original Story**: As a kid, I want to input what kind of communication I would like to happen so that my family can best support me emotionally.
+
+**_Revised Story_**: As a kid, I want to chose what kind of communication I would like to happen from a list, such as "need to talk", so that my family can best support me emotionally.
 
 **Elaboration**: Users should be able to input what actions they are open to at the moment such as “need to talk” or "need some space” in order for families to better understand their needs at the moment.
 

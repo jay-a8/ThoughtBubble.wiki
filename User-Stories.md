@@ -26,7 +26,9 @@
 **Acceptance Test**: Be able to demonstrate the current need displayed being switched to the most recent need entered by the user.
 
 ## User Story 3. Display Mood
-**Story**: As a mother, I want to see the current emotional status my children have entered  so that I know where their heads are at.
+**Original Story**: As a mother, I want to see the current emotional status my children have entered so that I know where their heads are at.
+
+**_Revised Story_**: As a mother, I want to see the current emotional status my children have entered displayed on the main screen so that I know where their heads are at.
 
 **Elaboration**: Users should be able to view the mood that their group members have reported to stay updated on everyone's emotions.
 

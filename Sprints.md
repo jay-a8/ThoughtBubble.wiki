@@ -60,7 +60,7 @@ Sprint Goals
 + User profile
 + Add mood changes with colors
 + Create dummy users
-+ Create "What I Need" feature
++ Make all aspects resizable
 
 Sprint scrum master: Kaden
 

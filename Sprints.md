@@ -41,18 +41,18 @@ Sprint scrum master: Logan
 
 Sprint technical lead: Kaden
 
-Sprint velocity: 
+Sprint velocity: 9
 
 Team performance: 
 
 **Jarhec:** Created calendar on the homepage. With a scroll and mood inputs. Created calendar page that displays the big calendar. 
 
-Allison: 
-Kaden: 
-Hailey: Created a Group Class as well as a CSV file helper as a way to store data such as mood and status
-Logan: 
+**Allison:** Created a basic homepage, buttons to template pages, and variables to temporarily store information.
+**Kaden:** 
+**Hailey:** Created a Group Class as well as a CSV file helper as a way to store data such as mood and status
+**Logan:** 
 
-Sprint reflection: 
+Sprint reflection: Each member was assigned a specific task to contribute to the project, and each member successfully completed their assignment. As a team we now have a basic home page with working buttons, a dynamic calendar, a user class, test cases, and how we would handle stored information. A good foundation has been made for future sprints to build on. We are having issues with storing information in the user class and accessing information from one page to another. 
 
 ## Sprint 3
 ###### 03/06 - 03/26

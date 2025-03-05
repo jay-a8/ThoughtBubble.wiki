@@ -13,13 +13,13 @@ Sprint velocity: 8
 
 ## Team Performance
 
-| Name    | Contribution (%) | Tasks Completed |
-|---------|----------------|----------------|
-| **Jarhec**  | 20% | Researched and installed JavaFX. Created a simple working program to get familiarized with JavaFX. Getting familiar with GitHub. Contributed to Project Wiki. |
-| **Allison** | 20% | Researched and installed JavaFX. Getting familiar with GitHub. Contributed to Project Wiki. |
-| **Kaden**   | 20% | Researched and installed JavaFX. Getting familiar with GitHub. Contributed to Project Wiki. |
-| **Hailey**  | 20% | Researched and installed JavaFX. Getting familiar with GitHub. Contributed to Project Wiki. |
-| **Logan**   | 20% | Researched and installed JavaFX. Getting familiar with GitHub. Contributed to Project Wiki. |
+| Member    | Contribution (%) | Tasks Completed |
+|---------|:----------------:|----------------|
+| **Jarhec**  | <center>20%</center> | Researched and installed JavaFX. Created a simple working program to get familiarized with JavaFX. Getting familiar with GitHub. Contributed to Project Wiki. |
+| **Allison** | <center>20%</center> | Researched and installed JavaFX. Getting familiar with GitHub. Contributed to Project Wiki. |
+| **Kaden**   | <center>20%</center> | Researched and installed JavaFX. Getting familiar with GitHub. Contributed to Project Wiki. |
+| **Hailey**  | <center>20%</center> | Researched and installed JavaFX. Getting familiar with GitHub. Contributed to Project Wiki. |
+| **Logan**   | <center>20%</center> | Researched and installed JavaFX. Getting familiar with GitHub. Contributed to Project Wiki. |
 
 Sprint reflection: Communication and working on Wiki pages went very well. Getting at least one GUI working went well. Getting branches and being organized with issues and requirements went well also. 
 Getting JavaFX working for everyone was a challenge and getting everyone to be able to run the same project was giving us challenges.

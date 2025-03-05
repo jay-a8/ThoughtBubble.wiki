@@ -98,3 +98,14 @@
 **Effort Estimation**: 21
 
 **Acceptance Test**: Be able to display changed group and member names.
+
+## User Story 9: User profile
+**Story**: As a user, I want to create a profile with my name, my age, and my birthday so that I have a personalized experience where I can access and contribute to the data stored related to me. 
+
+**Elaboration**: Users need the ability to create a profile with identifiable information, such as name, age, and birthday, so that the interface is personalized to them. The home page will display their name, the group displayed will show the other members in their group. The moods/needs entered will correctly be stored to the active user, and the active user can access their personal moods/needs entered previously as well as personal feedback and averages of moods entered.
+
+**Constraints**: Accessing completely different data stored by different users. 
+
+**Effort Estimation**: 21
+
+**Acceptance Test**: Be able the active users personal information and previous data entered. 

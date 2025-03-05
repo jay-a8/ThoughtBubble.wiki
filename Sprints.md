@@ -59,7 +59,7 @@ Sprint Goals
 + Implement storing data
 + User profile
 + Add mood changes with colors
-+ Create dummy users
++ Keep info between scene changes
 + Make all aspects resizable
 
 Sprint scrum master: Kaden

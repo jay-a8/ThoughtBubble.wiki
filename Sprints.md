@@ -49,7 +49,7 @@ Team performance:
 
 Allison: 
 Kaden: 
-Hailey: 
+Hailey: Created a Group Class as well as a CSV file helper as a way to store data such as mood and status
 Logan: 
 
 Sprint reflection: 

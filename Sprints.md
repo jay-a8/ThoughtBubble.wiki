@@ -43,15 +43,13 @@ Sprint velocity: 9
 
 Team performance: 
 
-**Jarhec:** Created calendar on the homepage. With a scroll and mood inputs. Created calendar page that displays the big calendar. 
-
-**Allison:** Created a basic homepage, buttons to template pages, and variables to temporarily store information.
-
-**Kaden:** Worked on different package/project management tools, currently settled on Maven for JavaFX usability.
-
-**Hailey:** Created a Group Class as well as a CSV file helper as a way to store data such as mood and status
-
-**Logan:** Created a User Class with basic functionality for temporarily storing current and previous moods.
+| Member    | Contribution (%) | Tasks Completed |
+|---------|:----------------:|----------------|
+| **Jarhec**  | <center>20%</center> | Created calendar on the homepage. With a scroll and mood inputs. Created calendar page that displays the big calendar.|
+| **Allison** | <center>20%</center> | Created a basic homepage, buttons to template pages, and variables to temporarily store information. |
+| **Kaden**   | <center>20%</center> | Worked on different package/project management tools, currently settled on Maven for JavaFX usability.|
+| **Hailey**  | <center>20%</center> | Created a Group Class as well as a CSV file helper as a way to store data such as mood and status |
+| **Logan**   | <center>20%</center> |  Created a User Class with basic functionality for temporarily storing current and previous moods.|
 
 Sprint reflection: Each member was assigned a specific task to contribute to the project, and each member successfully completed their assignment. As a team we now have a basic home page with working buttons, a dynamic calendar, a user class, test cases, and how we would handle stored information. A good foundation has been made for future sprints to build on. We are having issues with storing information in the user class and accessing information from one page to another. 
 

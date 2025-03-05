@@ -51,7 +51,7 @@ Team performance:
 
 **Hailey:** Created a Group Class as well as a CSV file helper as a way to store data such as mood and status
 
-**Logan:** 
+**Logan:** Created a User Class with basic functionality for temporarily storing current and previous moods.
 
 Sprint reflection: Each member was assigned a specific task to contribute to the project, and each member successfully completed their assignment. As a team we now have a basic home page with working buttons, a dynamic calendar, a user class, test cases, and how we would handle stored information. A good foundation has been made for future sprints to build on. We are having issues with storing information in the user class and accessing information from one page to another. 
 

@@ -1,9 +1,9 @@
 ## Sprint 1
 ###### 02/05 - 02/19
 Sprint Goals
-+ Start installing JavaFx
-+ Easy Hello World using JavaFx
-+ Make sure everyone can run JavaFx
++ Start installing JavaFX
++ Easy Hello World using JavaFX
++ Make sure everyone can run JavaFX
 
 Scrum master: Allison
 
@@ -24,7 +24,7 @@ Team performance:
 **Logan:** 20%, researched and installed JavaFX. Getting familiar with Github. Contributed to Project Wiki.
 
 Sprint reflection: Communication and working on Wiki pages went very well. Getting at least one GUI working went well. Getting branches and being organized with issues and requirements went well also. 
-Getting JavaFx working for everyone was a challenge and getting everyone to be able to run the same project was giving us challenges.
+Getting JavaFX working for everyone was a challenge and getting everyone to be able to run the same project was giving us challenges.
 
 
 ## Sprint 2

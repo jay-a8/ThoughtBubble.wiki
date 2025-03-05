@@ -44,7 +44,8 @@ Sprint technical lead: Kaden
 Sprint velocity: 
 
 Team performance: 
-Jarhec: 
+** Jarhec: ** Created calendar on the homepage. With a scroll and mood inputs. Created calendar page that displays the big calendar. 
+
 Allison: 
 Kaden: 
 Hailey: 

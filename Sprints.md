@@ -49,7 +49,7 @@ Team performance:
 
 **Allison:** Created a basic homepage, buttons to template pages, and variables to temporarily store information.
 
-**Kaden:** 
+**Kaden:** Worked on different package/project management tools, currently settled on Maven for JavaFX usability.
 
 **Hailey:** Created a Group Class as well as a CSV file helper as a way to store data such as mood and status
 

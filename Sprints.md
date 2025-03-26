@@ -56,9 +56,9 @@ Sprint reflection: Each member was assigned a specific task to contribute to the
 ## Sprint 3
 ###### 03/06 - 03/26
 Sprint Goals
-+ Implement storing data
++ Work on CSVHelper storing data
 + User profile
-+ Add mood changes with colors
++ Events page
 + Keep info between scene changes
 + Make all aspects resizable
 
@@ -85,10 +85,11 @@ Sprint reflection: Each member successfully completed their assigned issue for t
 ## Sprint 4
 ###### 03/27 - 04/09
 Sprint Goals
-+ User groups
++ Implement CSVHelper
++ Feedback page
++ Groups page
 + Turn data into feedback
 + Turn data into pie chart
-+ Add nicknames for users in groups
 
 Sprint scrum master: Jarhec
 
@@ -112,7 +113,7 @@ Sprint Goals
 + Finalize Readme file
 + Add display of groups emotions
 + Add calendar events
-+ Add profile picture to user
++ Add groups aspect
 
 Sprint scrum master: Allsion
 

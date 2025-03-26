@@ -86,11 +86,11 @@ Sprint reflection: Each member successfully completed their assigned issue for t
 ###### 03/27 - 04/09
 Sprint Goals
 + Implement CSVHelper
-+ Use CSVHelper
 + Feedback page
 + Groups page
 + Turn data into feedback
-+ Turn data into pie chart
++ Sign-in page
++ Access same user with log in
 
 Sprint scrum master: Jarhec
 

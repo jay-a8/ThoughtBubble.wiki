@@ -66,20 +66,20 @@ Sprint scrum master: Kaden
 
 Sprint technical lead: Hailey
 
-Sprint velocity: 
+Sprint velocity: 5
 
 Team performance: 
 
 | Member    | Contribution (%) | Tasks Completed |
 |---------|:----------------:|----------------|
-| **Jarhec**  | <center>20%</center> | Created the profile page, which includes the username, password, age, email, and profile picture. Updated User class to save everything from the profile page. |
-| **Allison** | <center>20%</center> | Created a basic homepage, buttons to template pages, and variables to temporarily store information. |
-| **Kaden**   | <center>20%</center> | Worked on different package/project management tools, currently settled on Maven for JavaFX usability.|
-| **Hailey**  | <center>20%</center> | Created a Group Class as well as a CSV file helper as a way to store data such as mood and status |
-| **Logan**   | <center>20%</center> |  Created a User Class with basic functionality for temporarily storing current and previous moods.|
+| **Jarhec**  | <center>23%</center> | Created the profile page, which includes the username, password, age, email, and profile picture. Updated User class to save everything from the profile page. |
+| **Allison** | <center>23%</center> | Created a basic homepage, buttons to template pages, and variables to temporarily store information. |
+| **Kaden**   | <center>18%</center> | Worked on different package/project management tools, currently settled on Maven for JavaFX usability.|
+| **Hailey**  | <center>18%</center> | Created a Group Class as well as a CSV file helper as a way to store data such as mood and status |
+| **Logan**   | <center>18%</center> |  Created a User Class with basic functionality for temporarily storing current and previous moods.|
 
 
-Sprint reflection: 
+Sprint reflection: Each member successfully completed their assigned issue for this sprint. We have data within a single session saving to the same user and a csv file. Several pages were updated with extra functionality. Next sprint we will focus on accessing the same user with previously stored data in the csv file.
 
 
 ## Sprint 4

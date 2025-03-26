@@ -19,9 +19,9 @@ User Interface (Primary)
  Data Storing(Secondary)
 + Kaden - Sophomore in Cybersecurity
 
- Integration and Maven (Primary)
+         Integration and Maven (Primary)
 
- Data Storing (Secondary)
+         Data Storing (Secondary)
 + Hailey - Senior in Computer Science
 
  Data Storing (Primary)

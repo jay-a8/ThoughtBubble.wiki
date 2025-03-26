@@ -10,9 +10,16 @@ Below is a mockup for the future homepage of ThoughtBubble:
 
 ## Team:
 + Allison - Sophomore in Cybersecurity
-###
+###User Interface (Primary)
 + Logan - Junior in Computer Science
+###User Classes
+###Data Storing(Secondary)
 + Kaden - Sophomore in Cybersecurity
+###Integration and Maven (Primary)
+###Data Storing (Secondary)
 + Hailey - Senior in Computer Science
+###Data Storing (Primary)
 + Jarhec - Sophomore in Computer Science
+###Integration (Secondary)
+###User Interface(Secondary)
 

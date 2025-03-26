@@ -10,6 +10,7 @@ Below is a mockup for the future homepage of ThoughtBubble:
 
 ## Team:
 + Allison - Sophomore in Cybersecurity
+###
 + Logan - Junior in Computer Science
 + Kaden - Sophomore in Cybersecurity
 + Hailey - Senior in Computer Science

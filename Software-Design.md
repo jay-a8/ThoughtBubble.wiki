@@ -29,7 +29,7 @@ App - Initializes our app, by loading up the main JavaFX scene and puts the crea
 
 + SessionManager - Called once within the JavaFX Controller classes and facilitates the passing of objects (particularly Users) between pages of the application. 
 
-+ CSVHelper - Collects the data fed to the chart (from the User) and writes them to a CSV file. It also reads from previously generated files to allow users to see their past data. 
++ CSVHelper - Acts as a dependency for the Chart and collects the data passed from the User to the Chart and writes them to a CSV file. It also reads from previously generated files to allow users to see their past data. 
 
 + Event - A dependency of the EventSceneController, holding the calendar data for persistent events that are created by users. 
 

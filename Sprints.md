@@ -90,20 +90,23 @@ Sprint Goals
 + Groups page
 + Maven setup
 + Sign-in page
-+ Access same user with log in
++ Access same user with profile entry
 
 Sprint scrum master: Jarhec
 
 Sprint technical lead: Allison
 
-Sprint velocity: 
+Sprint velocity: 6
 
 Team performance: 
-Jarhec:
-Allison: 
-Kaden: 
-Hailey: 
-Logan: 
+
+| Member    | Contribution (%) | Tasks Completed |
+|---------|:----------------:|----------------|
+| **Jarhec**  | <center>20%</center> | content |
+| **Allison** | <center>17%</center> | content |
+| **Kaden**   | <center>21%</center> | content |
+| **Hailey**  | <center>21%</center> | content |
+| **Logan**   | <center>21%</center> | content |
 
 Sprint reflection: 
 

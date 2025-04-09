@@ -106,7 +106,7 @@ Team performance:
 | **Allison** | <center>16%</center> | content |
 | **Kaden**   | <center>21%</center> | content |
 | **Hailey**  | <center>21%</center> | implemented CSV helper to store moods and needs for users, group page displays most recent mood and need for current user, created feedback page with Graph and Table. |
-| **Logan**   | <center>21%</center> | content |
+| **Logan**   | <center>21%</center> | Created a login page that will be the starting page of the program next sprint.|
 
 Sprint reflection: 
 

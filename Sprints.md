@@ -102,8 +102,8 @@ Team performance:
 
 | Member    | Contribution (%) | Tasks Completed |
 |---------|:----------------:|----------------|
-| **Jarhec**  | <center>20%</center> | content |
-| **Allison** | <center>17%</center> | content |
+| **Jarhec**  | <center>21%</center> | content |
+| **Allison** | <center>16%</center> | content |
 | **Kaden**   | <center>21%</center> | content |
 | **Hailey**  | <center>21%</center> | content |
 | **Logan**   | <center>21%</center> | content |

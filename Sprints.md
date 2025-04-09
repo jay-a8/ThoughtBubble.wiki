@@ -88,7 +88,7 @@ Sprint Goals
 + Implement CSVHelper
 + Feedback page
 + Groups page
-+ Turn data into feedback
++ Maven setup
 + Sign-in page
 + Access same user with log in
 

@@ -102,7 +102,7 @@ Team performance:
 
 | Member    | Contribution (%) | Tasks Completed |
 |---------|:----------------:|----------------|
-| **Jarhec**  | <center>21%</center> | content |
+| **Jarhec**  | <center>21%</center> | Created the groups page, which includes the 4 people in a group, the download button, and being able to sync the moods with the color, status, email, age, and the username. |
 | **Allison** | <center>16%</center> | content |
 | **Kaden**   | <center>21%</center> | content |
 | **Hailey**  | <center>21%</center> | content |

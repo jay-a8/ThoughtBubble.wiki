@@ -82,11 +82,11 @@
 
 **Elaboration**: Users need the ability to add all the people they want to a group so that no one feels left out.
 
-**Constraints**: Groups are currently limited to 10 members per group.
+**Constraints**: Groups are currently limited to 5 members per group.
 
 **Effort Estimation**: 21
 
-**Acceptance Test**: Be able to add up to 10 unique users to a group.
+**Acceptance Test**: Be able to add up to 5 unique users to a group.
 
 ## User Story 8: Customizable Groups
 **Story**: As a father, I want to be able to customize the name displayed for my group as well as customize my family member’s display names so that I can refer to my family as the nicknames I know them by.

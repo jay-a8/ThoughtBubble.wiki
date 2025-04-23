@@ -1,4 +1,4 @@
-
+<img width="939" alt="Screenshot 2025-04-23 at 3 41 18 PM" src="https://github.com/user-attachments/assets/55890b4f-49c0-43ed-9ce4-7ad759ba7dc2" />
 
 ## Class-Level Design
 Legend:
@@ -22,13 +22,16 @@ App - Initializes our app, by loading up the main JavaFX scene and puts the crea
 
 + Group - The group class is where User objects are collected and their data is shared with one another.
 
++ Event - A dependency of the EventSceneController, holding the calendar data for persistent events that are created by users but whose operations are associated with groups.
+
 ## Singleton Classes
 
 + SessionManager - Called once within the JavaFX Controller classes and facilitates the passing of objects (particularly Users) between pages of the application. 
 
 + CSVHelper - Acts as a dependency for the Chart and collects the data passed from the User to the Chart and writes them to a CSV file. It also reads from previously generated files to allow users to see their past data. 
 
-+ Event - A dependency of the EventSceneController, holding the calendar data for persistent events that are created by users. 
++ MoodEntry - Holds all the data for a specific user, only one per user is instantiated and updated. It is a dependency of the CSVHelper as the information it holds is passed into the CSVHelper for storage and processing.
+ 
 
 ## Controller Classes
 

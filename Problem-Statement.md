@@ -12,7 +12,7 @@ The calendar view aims to show all the events that have been added for a given m
 
 User's mood data is aggregated and averaged on the Feedback page, which shows bar charts of different moods and the frequency at which they occurred. 
 
-The user interface aims to be inviting by using a variety of cool colors to promote a friendly and welcoming environment. Our primary UI focus will be using a black as the primary color with cool blues, greens, and purples accenting the content. 
+The user interface aims to be inviting by using a variety of cool colors to promote a friendly and welcoming environment. Our primary UI focus will be using a cream as the primary color with cool blues, greens, and pinks accenting the content. 
 
 ## End User Profile
 The primary end user for our family communication planner is an average family with basic modern skills when it comes to using technology. With families using the tool, there will be members of various ages that may have a lower or higher grasp of these skills, in which the tool will need to accommodate for in its ease of use. There also may be members of a family who are either too young or old to use technology effectively, where we will need basic functionality for users in this case. Families can also change, in which the tool will need to adapt to these changes, which can create an overall tailored experience for "families" that may not be all blood-related. 

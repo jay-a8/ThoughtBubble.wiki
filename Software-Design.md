@@ -1,5 +1,4 @@
 
-<img width="941" alt="Software Design" src="https://github.com/user-attachments/assets/b971300e-6dcd-4659-80c4-7660fb29d7f0" />
 
 ## Class-Level Design
 Legend:
@@ -20,8 +19,6 @@ App - Initializes our app, by loading up the main JavaFX scene and puts the crea
 ## Baseline Classes 
 
 + User - The heart of our application, as it stores all of the information pertaining to a user (name, email, password, mood, etc). The user can manipulate all of their attributes, and the users can also be an object of the Group class. 
-
-+ Chart - All data storage is to be offhanded to the Chart class which institutes a singleton CSVHelper. It will hold the moodData of a particular user and assigns the colors to them 
 
 + Group - The group class is where User objects are collected and their data is shared with one another.
 

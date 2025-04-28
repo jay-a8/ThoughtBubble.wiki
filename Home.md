@@ -9,6 +9,8 @@ Below is a mockup for the future homepage of ThoughtBubble:
 #### Learn more about ThoughtBubble:
 [Domain Model](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-thejetsons/wiki/Domain-Model)
 
+[Non-Functional Requirements](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-thejetsons/wiki/Non%E2%80%90functional-Requirements)
+
 [Problem Statement](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-thejetsons/wiki/Problem-Statement)
 
 ## Team:

@@ -46,7 +46,7 @@
 ## User Story 4. Display Needs
 **Original Story**: As an out-of-state college student, I want to be able to see my group member’s needs so that I know when I should reach out to my family.
 
-**_Revised Story_**: As an out-of-state college student, I want to be able to see my group member’s needs displayed on the main screen so that I know when I should reach out to my family.
+**_Revised Story_**: As an out-of-state college student, I want to be able to see my group member’s needs displayed on a groups page so that I know when I should reach out to my family.
 
 **Elaboration**: Users should be able to view the needs of family members in a group so that they know what the next step is to help their family member.
 

@@ -13,6 +13,8 @@ Below is a mockup for the future homepage of ThoughtBubble:
 
 [Problem Statement](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-thejetsons/wiki/Problem-Statement)
 
+[Software Design](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-thejetsons/wiki/Software-Design)
+
 ## Team:
 + Allison - Sophomore in Cybersecurity
  

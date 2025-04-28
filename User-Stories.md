@@ -1,7 +1,6 @@
 ## User Story 1. Input Mood
-**Original Story**: As a user, I want to input my current emotional status and have it saved so that I can document how I am feeling.
 
-**_Revised Story_**: As a user, I want to input my current emotional status using a dropdown list, and have it saved in the app so that I can document how I am feeling.
+**Story**: As a user, I want to input my current emotional status using a dropdown list, and have it saved in the app so that I can document how I am feeling.
 
 **Elaboration**: Users should be able to input their mood using a dropdown menu of preset moods and have all their past moods saved on the platform as a way to see where they were emotionally and where they are now.
 
@@ -14,9 +13,7 @@
 ---
 
 ## User Story 2. Input Needs
-**Original Story**: As a kid, I want to input what kind of communication I would like to happen so that my family can best support me emotionally.
-
-**_Revised Story_**: As a kid, I want to choose what kind of communication I would like to happen from a list, such as "need to talk", so that my family can best support me emotionally.
+**Story**: As a kid, I want to choose what kind of communication I would like to happen from a list, such as "need to talk", so that my family can best support me emotionally.
 
 **Elaboration**: Users should be able to input what actions they are open to at the moment such as “need to talk” or "need some space” in order for families to better understand their needs at the moment.
 
@@ -29,9 +26,7 @@
 ---
 
 ## User Story 3. Display Mood
-**Original Story**: As a mother, I want to see the current emotional status my children have entered so that I know where their heads are at.
-
-**_Revised Story_**: As a mother, I want to see the current emotional status my children have entered displayed on the main screen so that I know where their heads are at.
+**Story**: As a mother, I want to see the current emotional status my children have entered displayed on the main screen so that I know where their heads are at.
 
 **Elaboration**: Users should be able to view the mood that their group members have reported to stay updated on everyone's emotions.
 
@@ -44,9 +39,7 @@
 ---
 
 ## User Story 4. Display Needs
-**Original Story**: As an out-of-state college student, I want to be able to see my group member’s needs so that I know when I should reach out to my family.
-
-**_Revised Story_**: As an out-of-state college student, I want to be able to see my group member’s needs displayed on a groups page so that I know when I should reach out to my family.
+**Story**: As an out-of-state college student, I want to be able to see my group member’s needs displayed on a groups page so that I know when I should reach out to my family.
 
 **Elaboration**: Users should be able to view the needs of family members in a group so that they know what the next step is to help their family member.
 
@@ -59,9 +52,7 @@
 ---
 
 ## User Story 5. Keep Track of Emotions
-**Original Story**: As a user, I want a calendar that displays my family members' moods and an approximate time they entered them so that I can see if a member’s mood drastically changes and check up on them.
-
-**_Revised Story_**: As a user, I want a calendar that displays my family members' moods (using color-coded mood icons) and the approximate time they were entered, so that I can track if a member’s mood drastically changes (e.g., from 'happy' to 'sad') and check up on them.
+**Story**: As a user, I want a calendar that displays my family members' moods (using color-coded mood icons) and the approximate time they were entered, so that I can track if a member’s mood drastically changes (e.g., from 'happy' to 'sad') and check up on them.
 
 **Elaboration**: Users need the ability to see changes in family members' mood throughout the day/week to be able to have the bigger picture of their family’s head space.
 
@@ -74,9 +65,7 @@
 ---
 
 ## User Story 6. Mood Pie Chart
-**Original Story**: As the oldest child in the family, I want a quick way to see my feelings/mood average over the week so that I can gauge how I am doing overall.
-
-**_Revised Story_**: As the oldest child in the family, I want to see how often I entered different moods through a pie chart so that I can gauge how I am doing overall.
+**Story**: As the oldest child in the family, I want to see how often I entered different moods through a pie chart so that I can gauge how I am doing overall.
 
 **Elaboration**: Users need the ability to see a quick pie chart that shows the averages of their feelings/mood per week. The pie chart should be color coded to create efficiency and simple interpretation.
 

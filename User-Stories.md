@@ -76,7 +76,7 @@
 ## User Story 6. Mood Pie Chart
 **Original Story**: As the oldest child in the family, I want a quick way to see my feelings/mood average over the week so that I can gauge how I am doing overall.
 
-**_Revised Story_**: As the oldest child in the family, I want to see how often I entered different moods through a pie chart over a week of using the app so that I can gauge how I am doing overall.
+**_Revised Story_**: As the oldest child in the family, I want to see how often I entered different moods through a pie chart so that I can gauge how I am doing overall.
 
 **Elaboration**: Users need the ability to see a quick pie chart that shows the averages of their feelings/mood per week. The pie chart should be color coded to create efficiency and simple interpretation.
 
@@ -136,4 +136,4 @@
 
 **Effort Estimation**: 13
 
-**Acceptance Test**: Demonstrate a section of the UI that provides a group summary showing each member’s current mood and need status, refreshed with recent entries.
+**Acceptance Test**: Demonstrate a section of the UI that provides a group summary showing each member’s current mood, refreshed with recent entries.

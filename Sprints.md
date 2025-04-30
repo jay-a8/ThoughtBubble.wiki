@@ -125,11 +125,13 @@ Sprint technical lead: Jarhec
 
 Sprint velocity: 
 
-Team performance: 
-Jarhec:
-Allison: 
-Kaden: 
-Hailey: 
-Logan: 
+Team preformance:
+| Member    | Contribution (%) | Tasks Completed |
+|---------|:----------------:|----------------|
+| **Jarhec**  | <center>21%</center> | Created the groups page, which includes the 4 people in a group, the download button, and being able to sync the moods with the color, status, email, age, and the username. |
+| **Allison** | <center>16%</center> | content |
+| **Kaden**   | <center>21%</center> | content |
+| **Hailey**  | <center>21%</center> | implemented CSV helper to store moods and needs for users, group page displays most recent mood and need for current user, created feedback page with Graph and Table. |
+| **Logan**   | <center>21%</center> | Created a login page that will be the starting page of the program next sprint.|
 
 Sprint reflection: 

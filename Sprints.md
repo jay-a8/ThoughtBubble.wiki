@@ -133,6 +133,6 @@ Team performance:
 | **Allison** | <center>%</center> | content |
 | **Kaden**   | <center>%</center> | content |
 | **Hailey**  | <center>%</center> | content |
-| **Logan**   | <center>%</center> | content |
+| **Logan**   | <center>%</center> | Refined the login page to read users from a CSV. Added additional checks for special cases like creating new user when group is full, when user tries to make a user with no name or password, etc.|
 
 Sprint reflection: 

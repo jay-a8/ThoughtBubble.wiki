@@ -1,4 +1,6 @@
-<img width="939" alt="Screenshot 2025-04-23 at 3 41 18 PM" src="https://github.com/user-attachments/assets/55890b4f-49c0-43ed-9ce4-7ad759ba7dc2" />
+
+<img width="924" alt="Screenshot 2025-04-30 at 2 53 15 PM" src="https://github.com/user-attachments/assets/2b041d82-7590-46a7-9d27-443dd4c009af" />
+
 
 ## Class-Level Design
 Legend:

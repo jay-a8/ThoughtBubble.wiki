@@ -123,16 +123,16 @@ Sprint scrum master: Allison
 
 Sprint technical lead: Jarhec
 
-Sprint velocity: 
+Sprint velocity: 15
 
 Team performance:
 
 | Member    | Contribution (%) | Tasks Completed |
 |---------|:----------------:|----------------|
-| **Jarhec**  | <center>21%</center> | content |
-| **Allison** | <center>16%</center> | content |
-| **Kaden**   | <center>21%</center> | content |
-| **Hailey**  | <center>21%</center> | content |
-| **Logan**   | <center>21%</center> | content |
+| **Jarhec**  | <center>%</center> | content |
+| **Allison** | <center>%</center> | content |
+| **Kaden**   | <center>%</center> | content |
+| **Hailey**  | <center>%</center> | content |
+| **Logan**   | <center>%</center> | content |
 
 Sprint reflection: 

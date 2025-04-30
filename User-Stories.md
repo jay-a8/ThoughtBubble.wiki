@@ -77,8 +77,8 @@
 
 ---
 
-## User Story 7. Large Groups
-**Story**: As a member of a large friend group, I want to be able to add all my friends to the program so that we can all stay updated on emotional statuses.
+## User Story 7. Family Group Size
+**Story**: As a member of an average family, I want to be able to add all 5 of my family members to the program so that we can all stay updated on emotional statuses.
 
 **Elaboration**: Users need the ability to add all the people they want to a group so that no one feels left out.
 

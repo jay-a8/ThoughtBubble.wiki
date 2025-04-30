@@ -108,7 +108,7 @@ Team performance:
 | **Hailey**  | <center>21%</center> | implemented CSV helper to store moods and needs for users, group page displays most recent mood and need for current user, created feedback page with Graph and Table. |
 | **Logan**   | <center>21%</center> | Created a login page that will be the starting page of the program next sprint.|
 
-Sprint reflection: 
+Sprint reflection: Each member worked rigorously on their assigned task for this sprint. Every time Thought bubble is opened, the csv file is read and updates the information. Group pages was updated to have the users information in the group. We now have a sign in page as well. Next sprint we will focus on making final changes on all scenes and fixing details throughout. 
 
 
 ## Sprint 5
@@ -119,19 +119,20 @@ Sprint Goals
 + Add calendar events
 + Add groups aspect
 
-Sprint scrum master: Allsion
+Sprint scrum master: Allison
 
 Sprint technical lead: Jarhec
 
 Sprint velocity: 
 
-Team preformance:
+Team performance:
+
 | Member    | Contribution (%) | Tasks Completed |
 |---------|:----------------:|----------------|
-| **Jarhec**  | <center>21%</center> | Created the groups page, which includes the 4 people in a group, the download button, and being able to sync the moods with the color, status, email, age, and the username. |
+| **Jarhec**  | <center>21%</center> | content |
 | **Allison** | <center>16%</center> | content |
 | **Kaden**   | <center>21%</center> | content |
-| **Hailey**  | <center>21%</center> | implemented CSV helper to store moods and needs for users, group page displays most recent mood and need for current user, created feedback page with Graph and Table. |
-| **Logan**   | <center>21%</center> | Created a login page that will be the starting page of the program next sprint.|
+| **Hailey**  | <center>21%</center> | content |
+| **Logan**   | <center>21%</center> | content |
 
 Sprint reflection: 

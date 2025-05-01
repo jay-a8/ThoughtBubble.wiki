@@ -129,10 +129,10 @@ Team performance:
 
 | Member    | Contribution (%) | Tasks Completed |
 |---------|:----------------:|----------------|
-| **Jarhec**  | <center>%</center> | content |
-| **Allison** | <center>%</center> | content |
-| **Kaden**   | <center>%</center> | content |
-| **Hailey**  | <center>%</center> | content |
-| **Logan**   | <center>%</center> | Refined the login page to read users from a CSV. Added additional checks for special cases like creating new user when group is full, when user tries to make a user with no name or password, etc.|
+| **Jarhec**  | <center>20%</center> | content |
+| **Allison** | <center>20%</center> | Created the center on the Main Scene to get moods entered that day and their time. Added a legend to the Main Scene for moods. Code  clean up.  |
+| **Kaden**   | <center>20%</center> | content |
+| **Hailey**  | <center>20%</center> | content |
+| **Logan**   | <center>20%</center> | Refined the login page to read users from a CSV. Added additional checks for special cases like creating new user when group is full, when user tries to make a user with no name or password, etc.|
 
 Sprint reflection: 

@@ -129,10 +129,10 @@ Team performance:
 
 | Member    | Contribution (%) | Tasks Completed |
 |---------|:----------------:|----------------|
-| **Jarhec**  | <center>20%</center> | content |
+| **Jarhec**  | <center>20%</center> | Added the ability to delete and show the events on events page. Synced the calendar with events. Helped refactor code. |
 | **Allison** | <center>20%</center> | Created the center on the Main Scene to get moods entered that day and their time. Added a legend to the Main Scene for moods. Code  clean up.  |
 | **Kaden**   | <center>20%</center> | content |
 | **Hailey**  | <center>20%</center> | content |
 | **Logan**   | <center>20%</center> | Refined the login page to read users from a CSV. Added additional checks for special cases like creating new user when group is full, when user tries to make a user with no name or password, etc.|
 
-Sprint reflection: 
+Sprint reflection: This sprint went very well. We were able to deliver a successful product including all the features we wanted to implement in this last sprint. This includes, the login page and refining the rest of the pages which includes the events page, the feedback page, the groups page, and the calendar page. Great last demo and great project overall. In the future, we could possibly add features to be able to store multiple groups and be able to be in multiple groups and switch off between groups. For now, great project overall. 
